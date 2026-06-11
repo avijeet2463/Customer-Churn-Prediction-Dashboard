@@ -226,12 +226,19 @@ Based on the analysis, three retention strategies emerge:
 ## 👨‍💻 About Me
 
 **Avijeet Mohapatra**  
-B.Tech Computer Science & Engineering  
-C.V. Raman Global University, Bhubaneswar (2022–2026)
+B.Tech Computer Science & Engineering · C.V. Raman Global University (2026)
 
-I am a final-year CSE student passionate about Data Analytics, Machine Learning, and building end-to-end data products. This project is part of my portfolio demonstrating real-world ML engineering skills.
+Final-year CSE student who builds things end-to-end — not just models, but
+complete pipelines from raw data to deployed dashboards. This project covers
+EDA, ML engineering, BI reporting, and a live web app in one repo.
 
-**Currently open to:** Data Analyst · ML Engineer · AI Engineer roles (Bangalore / Delhi NCR / Remote)
+**What I bring:**
+- 🔍 Data analysis & storytelling — turning messy CSVs into business decisions
+- 🤖 ML engineering — feature engineering, imbalanced learning, model evaluation
+- 📊 BI & visualization — Power BI dashboards, interactive web charts
+- 🚀 End-to-end delivery — from Jupyter notebook to live GitHub Pages URL
+
+**Currently open to:** Fresher Data Analyst 
 
 <div align="center">
 
