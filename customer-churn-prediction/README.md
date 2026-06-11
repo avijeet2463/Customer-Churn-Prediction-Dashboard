@@ -235,7 +235,7 @@ I am a final-year CSE student passionate about Data Analytics, Machine Learning,
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Avijeet_Mohapatra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Avijeet_Mohapatra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avijeet-mohapatra-a4573a254/)
 [![GitHub](https://img.shields.io/badge/GitHub-avijeet2463-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/avijeet2463)
 [![Portfolio](https://img.shields.io/badge/Live_Dashboard-Visit-2ea44f?style=for-the-badge)](https://avijeet2463.github.io/Customer-Churn-Prediction-Dashboard/churn_dashboard.html)
 
